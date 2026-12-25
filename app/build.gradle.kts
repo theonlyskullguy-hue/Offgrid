@@ -4,11 +4,11 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 android {
-    namespace = "com.offgrid.app"
-    compileSdk = 34
+    namespace = "com.podkit.app"
+    compileSdk = 35
     defaultConfig {
-        applicationId = "com.offgrid.app"
-        minSdk = 26
+        applicationId = "com.podkit.app"
+        minSdk = 31
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
@@ -31,5 +31,4 @@ dependencies {
     implementation(platform("androidx.compose:compose-bom:2024.09.03"))
     implementation("androidx.compose.material3:material3")
     implementation("androidx.activity:activity-compose:1.9.2")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 }
